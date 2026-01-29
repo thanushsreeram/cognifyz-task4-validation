@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Cognifyz Task 4 - Validation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav>
+    <button onclick="showPage('form')">Register</button>
+    <button onclick="showPage('success')">Success</button>
+  </nav>
+
+  <!-- FORM PAGE -->
+  <section id="formPage" class="page">
+    <h2>User Registration</h2>
+
+    <form id="registerForm">
+      <label>Username</label>
+      <input type="text" id="username">
+      <small class="error" id="userError"></small>
+
+      <label>Email</label>
+      <input type="email" id="email">
+      <small class="error" id="emailError"></small>
+
+      <label>Password</label>
+      <input type="password" id="password">
+      <small class="error" id="passError"></small>
+
+      <label>Confirm Password</label>
+      <input type="password" id="confirmPassword">
+      <small class="error" id="confirmError"></small>
+
+      <button type="submit">Submit</button>
+    </form>
+  </section>
+
+  <!-- SUCCESS PAGE -->
+  <section id="successPage" class="page hidden">
+    <h2>🎉 Registration Successful</h2>
+    <p id="userData"></p>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
